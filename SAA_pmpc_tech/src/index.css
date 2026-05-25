@@ -1,0 +1,183 @@
+/* RESET */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+}
+
+/* CENTER PAGE */
+.main-container {
+  text-align: center;
+  margin-top: 100px;
+}
+
+/* GENERAL BUTTON */
+button {
+  margin: 10px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+
+  /* 🔥 FIX */
+  color: white;
+  background: black;
+}
+
+/* HOVER */
+button:hover {
+  opacity: 0.85;
+  transform: scale(1.05);
+}
+
+/* COLOR BUTTONS */
+.red {
+  background: #e74c3c;
+}
+
+.orange {
+  background: #e67e22;
+}
+
+.yellow {
+  background: #f1c40f;
+  color: black;
+}
+
+.green {
+  background: #2ecc71;
+}
+
+.blue {
+  background: #3498db;
+}
+
+.purple {
+  background: #9b59b6;
+}
+
+/* LOCKED BUTTON */
+.locked {
+  background: gray;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+/* CLICK TO WIN BUTTON */
+.click-win {
+  background: black;
+  color: white;
+  margin-top: 40px;
+}
+
+/* GAME PAGE BOX */
+.game-box {
+  width: 150px;
+  height: 150px;
+  margin: 20px auto;
+  border-radius: 12px;
+}
+
+/* MODAL BACKGROUND */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* POPUP CARD */
+.auth-card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+  width: 280px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+/* POPUP TEXT */
+.auth-card p {
+  font-size: 16px;
+  margin-bottom: 15px;
+  color: black;
+}
+
+/* POPUP BUTTON */
+.auth-card button {
+  width: 100%;
+  padding: 10px;
+  background: black;
+  color: white;
+}
+
+/* POPUP ANIMATION */
+.auth-card {
+  animation: popup 0.2s ease;
+}
+
+@keyframes popup {
+  from {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* 🔴 PANIC MODE SCREEN */
+.panic-screen {
+  animation: flash 0.5s infinite;
+  background: #330000;
+}
+
+/* 🔴 FLASH EFFECT */
+@keyframes flash {
+  0% { background: #330000; }
+  50% { background: #660000; }
+  100% { background: #330000; }
+}
+
+/* ⚡ SHAKING TEXT */
+.panic-text {
+  color: red;
+  animation: shake 0.3s infinite;
+}
+
+/* 💥 SHAKE */
+@keyframes shake {
+  0% { transform: translate(0px, 0px); }
+  25% { transform: translate(2px, -2px); }
+  50% { transform: translate(-2px, 2px); }
+  75% { transform: translate(2px, 2px); }
+  100% { transform: translate(0px, 0px); }
+}
+
+/* 🔥 BUTTON PANIC */
+.panic-btn {
+  background: red;
+  animation: pulse 0.6s infinite;
+}
+
+/* 💥 PULSE */
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.15); }
+  100% { transform: scale(1); }
+}
+
+/* 🧨 FINISH BUTTON */
+.finish-btn {
+  background: black;
+  color: white;
+  font-weight: bold;
+}
